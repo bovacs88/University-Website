@@ -1,0 +1,318 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color:#003366 ;   
+    color : #ffffff;
+}
+
+header {
+    display: flex;
+    align-items: left;
+    justify-content: left; /* Center horizontally */
+    background: #003366;
+    color: #ffffff;
+    padding: 1.5rem 0;
+    text-align: left;
+}
+
+header .logo {
+    flex: 1;
+    text-align: left;
+    padding-left:4rem;
+}
+
+header .logo img {
+    max-height: 80px;
+}
+
+header .header-text {
+    flex:50;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #003366;
+    padding: 1rem 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+nav a:hover {
+    background: #50759c;
+    transition: background 0.3s;
+}
+
+/* Add responsive styles for navigation */
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 100%;
+        padding: 0.8rem 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    nav a:last-child {
+        border-bottom: none;
+    }
+}
+
+.hero {
+    background-image: url('uni.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    color: #ffffff;
+    text-align: left ; /* Align text to the left */
+    padding: 6rem 1rem; /* Adjust padding as needed */
+    margin-bottom: 2rem; /* Adjust margin as needed */
+    position: relative;
+    min-height: 200vh; /* Ensure the container is tall enough to display the background image */
+    border: 5px solid #003366; /* Add a visible border */
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    max-width: 600px;
+    margin-left: 3rem; 
+}
+
+.hero:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+}
+
+.cta-button {
+    padding: 0.7rem 1.5rem;
+    background: #0059b3;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.cta-button:hover {
+    background: #003366;
+    transition: background 0.3s;
+}
+
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto 2rem auto;
+    padding: 1rem 2rem;
+    background: #003366;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.content h2 {
+    margin-bottom: 1rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+.news-list {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line if needed */
+    gap: 1.5rem;
+    justify-content: space-between; /* Distributes items evenly */
+}
+
+.news-item {
+    flex: 1;
+    min-width: 300px; /* Minimum width of each news item */
+    background: #ffffff;
+    padding: 1rem;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.news-item .news-img {
+    width: 100%; /* Make image fill the container width */
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.news-item h3 {
+    color: #004080;
+    margin-bottom: 0.5rem;
+}
+
+.news-item p {
+    color: #333;
+}
+
+.news-item a {
+    color: #0059b3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.news-item:hover {
+    background: #d1e7ff;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin: 2rem 0;
+    padding: 1rem 0;
+    background: #939185;
+    border-radius: 8px;
+}
+
+.stats div {
+    text-align: center;
+    flex: 1;
+}
+
+.stats h3 {
+    color: #004080;
+    font-size: 2rem;
+}
+
+.stats p {
+    font-size: 1.2rem;
+}
+
+footer {
+    background: #004080;
+    color: #939185;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+footer p {
+    font-size: 1rem;
+}
+.faculties-list {
+    display: flex;
+    flex-wrap: wrap; /* Allows items to wrap to the next line if needed */
+    gap: 2rem;
+    justify-content: space-between; /* Distributes items evenly */
+    text-align: center;
+}
+
+.faculty {
+    flex: 1;
+    min-width: 250px; /* Minimum width of each faculty item */
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 8px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.faculty .faculty-img {
+    width: 100%; /* Ensure image fits within the container */
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.faculty i {
+    display: none; /* Hide the icon if using images */
+    font-size: 2.5rem;
+    color: #004080;
+}
+
+.faculty h3 {
+    margin: 1rem 0;
+    color: #004080;
+}
+
+.faculty p {
+    color: #525252;
+}
+
+.faculty:hover {
+    transform: scale(1.05);
+    background: #d1e7ff;
+}
+
+.faculty-detail-img {
+    display: block;
+    margin: 0 auto;
+    max-width: 50%;
+    border-radius: 8px;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 2em auto;
+    background: white;
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    color: #004080;
+  }
+  form input, form select, form button {
+    display: block;
+    width: 100%;
+    margin: 0.5em 0;
+    padding: 0.8em;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    color: #004080;
+  }
+  .form-container h2 {
+     color: #004080;
+}
+nav a.active {
+    background-color: #0059b3; /* Highlight active link background */
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    color: white; /* Optional: makes the active text white */
+  }
+  
+
+ 

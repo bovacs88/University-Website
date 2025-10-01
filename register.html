@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | SAR System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+
+
+    <header>
+      <div class="logo">
+          <img src="logo.webp" alt="Alryada University Logo">
+      </div>
+      <div class="header-text">
+          <h1>Student Activities Repository</h1>
+      
+      </div>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="book.html">Book Event</a>
+      <a href="history.html">Event History</a>
+      <a href="calendar.html">Calendar</a>
+      <a href="contact.html">Contact Us</a>
+</nav>
+
+  <main class="form-container">
+    <h2>Registration</h2>
+    <form id="registerForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <select required>
+        <option value="">Select Faculty</option>
+        <option value="csai">Computer Science & AI</option>
+        <option value="dentistry">Dentistry</option>
+        <option value="physical-therapy">Physical Therapy</option>
+      </select>
+      <button type="submit">Register</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Alryada University for Science and Technology. All rights reserved.</p>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

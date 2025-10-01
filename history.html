@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History | SAR System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+
+
+    <header>
+      <div class="logo">
+          <img src="logo.webp" alt="Alryada University Logo">
+      </div>
+      <div class="header-text">
+          <h1>Student Activities Repository</h1>
+      
+      </div>
+  </header>
+
+<nav>
+    <a href="index.html">Home</a>
+      <a href="register.html" >Register</a>
+      <a href="book.html" >Book Event</a>
+      <a href="history.html"class="active">Event History</a>
+      <a href="calendar.html">Calendar</a>
+      <a href="contact.html">Contact Us</a>
+</nav>  
+  
+
+  <main class="form-container">
+    <h2>BOOK</h2>
+    <form id="registerForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <select id="eventSelect" required>
+        <option value="">-- Select an Event --</option>
+        <option value="AI & Machine Learning Workshop">AI & Machine Learning Workshop</option>
+        <option value="Football Tournament">Football Tournament</option>
+        <option value="Art & Creativity Day">Art & Creativity Day</option>
+      </select>
+      <button type="submit">Book Now</button>
+    </form>
+  
+    <div id="materialsSection" style="display: none;">
+      <h3>Event Materials</h3>
+      <ul id="materialsList"></ul>
+    </div>
+  </main>
+  
+
+  <footer>
+    <p>&copy; 2024 Alryada University for Science and Technology. All rights reserved.</p>
+</footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
